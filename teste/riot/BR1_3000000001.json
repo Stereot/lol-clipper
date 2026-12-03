@@ -1,0 +1,177 @@
+{
+ "metadata": {
+  "matchId": "BR1_3000000001",
+  "participants": [
+   "puuid-1",
+   "puuid-2",
+   "puuid-jogador-teste",
+   "puuid-4",
+   "puuid-5",
+   "puuid-6",
+   "puuid-7",
+   "puuid-8",
+   "puuid-9",
+   "puuid-10"
+  ]
+ },
+ "info": {
+  "gameCreation": 1790974142300,
+  "gameStartTimestamp": 1790974202300,
+  "gameEndTimestamp": 1790976002300,
+  "gameDuration": 1800,
+  "gameMode": "CLASSIC",
+  "queueId": 420,
+  "participants": [
+   {
+    "participantId": 1,
+    "puuid": "puuid-1",
+    "teamId": 100,
+    "win": false,
+    "championName": "Ornn",
+    "riotIdGameName": "Jogador1",
+    "riotIdTagline": "BR1",
+    "kills": 0,
+    "deaths": 0,
+    "assists": 0,
+    "challenges": {
+     "epicMonsterSteals": 0
+    }
+   },
+   {
+    "participantId": 2,
+    "puuid": "puuid-2",
+    "teamId": 100,
+    "win": false,
+    "championName": "LeeSin",
+    "riotIdGameName": "Jogador2",
+    "riotIdTagline": "BR1",
+    "kills": 0,
+    "deaths": 0,
+    "assists": 0,
+    "challenges": {
+     "epicMonsterSteals": 0
+    }
+   },
+   {
+    "participantId": 3,
+    "puuid": "puuid-jogador-teste",
+    "teamId": 100,
+    "win": false,
+    "championName": "Ahri",
+    "riotIdGameName": "Jogador Teste",
+    "riotIdTagline": "BR1",
+    "kills": 9,
+    "deaths": 2,
+    "assists": 7,
+    "challenges": {
+     "epicMonsterSteals": 0
+    }
+   },
+   {
+    "participantId": 4,
+    "puuid": "puuid-4",
+    "teamId": 100,
+    "win": false,
+    "championName": "Thresh",
+    "riotIdGameName": "Jogador4",
+    "riotIdTagline": "BR1",
+    "kills": 0,
+    "deaths": 0,
+    "assists": 0,
+    "challenges": {
+     "epicMonsterSteals": 0
+    }
+   },
+   {
+    "participantId": 5,
+    "puuid": "puuid-5",
+    "teamId": 100,
+    "win": false,
+    "championName": "Ahri",
+    "riotIdGameName": "Jogador5",
+    "riotIdTagline": "BR1",
+    "kills": 0,
+    "deaths": 0,
+    "assists": 0,
+    "challenges": {
+     "epicMonsterSteals": 0
+    }
+   },
+   {
+    "participantId": 6,
+    "puuid": "puuid-6",
+    "teamId": 200,
+    "win": true,
+    "championName": "Darius",
+    "riotIdGameName": "Jogador6",
+    "riotIdTagline": "BR1",
+    "kills": 0,
+    "deaths": 0,
+    "assists": 0,
+    "challenges": {
+     "epicMonsterSteals": 0
+    }
+   },
+   {
+    "participantId": 7,
+    "puuid": "puuid-7",
+    "teamId": 200,
+    "win": true,
+    "championName": "Viego",
+    "riotIdGameName": "Jogador7",
+    "riotIdTagline": "BR1",
+    "kills": 0,
+    "deaths": 0,
+    "assists": 0,
+    "challenges": {
+     "epicMonsterSteals": 0
+    }
+   },
+   {
+    "participantId": 8,
+    "puuid": "puuid-8",
+    "teamId": 200,
+    "win": true,
+    "championName": "Zed",
+    "riotIdGameName": "Jogador8",
+    "riotIdTagline": "BR1",
+    "kills": 0,
+    "deaths": 0,
+    "assists": 0,
+    "challenges": {
+     "epicMonsterSteals": 0
+    }
+   },
+   {
+    "participantId": 9,
+    "puuid": "puuid-9",
+    "teamId": 200,
+    "win": true,
+    "championName": "Jinx",
+    "riotIdGameName": "Jogador9",
+    "riotIdTagline": "BR1",
+    "kills": 0,
+    "deaths": 0,
+    "assists": 0,
+    "challenges": {
+     "epicMonsterSteals": 0
+    }
+   },
+   {
+    "participantId": 10,
+    "puuid": "puuid-10",
+    "teamId": 200,
+    "win": true,
+    "championName": "Nautilus",
+    "riotIdGameName": "Jogador10",
+    "riotIdTagline": "BR1",
+    "kills": 0,
+    "deaths": 0,
+    "assists": 0,
+    "challenges": {
+     "epicMonsterSteals": 0
+    }
+   }
+  ]
+ }
+}

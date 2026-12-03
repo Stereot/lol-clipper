@@ -1,0 +1,122 @@
+# Copie este arquivo para config.toml e ajuste. O config.toml só precisa ter
+# o que você quer mudar; o resto vem daqui.
+
+[paths]
+# Onde ficam os cortes. Vazio = <sua pasta de usuário>/Videos/lol-clipper.
+# Evite pastas do OneDrive.
+output_dir = ""
+# Pasta onde ficam as gravações das partidas (é onde o OBS deve salvar). Aparecem na tela
+# Gravações do painel. Vazio = <output_dir>/gravacoes, criada automaticamente.
+recordings_dir = ""
+
+[riot]
+# Chave da API da Riot: https://developer.riotgames.com (a chave de desenvolvimento
+# vence a cada 24 h). Prefira deixar vazio aqui e definir a variável RIOT_API_KEY.
+api_key = ""
+# Contas cujas partidas o programa procura, no formato "Nome#TAG": a sua primeiro e
+# depois quem você costuma assistir como espectador. Os cortes focam na primeira
+# dessas contas que estiver na partida.
+contas = []
+# Roteamento regional: americas (BR, NA, LAN, LAS), europe, asia ou sea.
+routing = "americas"
+
+[clips]
+# Usado pelo "Gerar cortes" do Estúdio (e pelo comando antigo "cortar").
+# Layout do comando "cortar": zoom (centro 4:5 sobre fundo desfocado), crop (9:16 tela cheia)
+# ou blur (jogo inteiro sobre fundo desfocado). No Estúdio o layout vem do preset.
+layout = "zoom"
+pre_seconds = 12      # quanto mostrar antes do primeiro lance do trecho
+post_seconds = 5      # quanto mostrar depois do último
+merge_gap = 10        # lances com menos de X s entre si viram um trecho só
+max_duration = 60
+min_score = 9         # nota mínima de um grupo de lances (uma assistência de suporte vale 9)
+max_clips = 10        # só no comando "cortar"
+
+# Nota de cada evento do jogador em foco. Um corte soma as notas dos seus eventos.
+# A API da Riot não diz qual objetivo foi roubado, só quantos cada jogador roubou;
+# o programa marca como roubo os abates de objetivo dele com menos ajuda do time.
+[scores]
+kill = 15
+solo_kill_bonus = 10
+assist = 4
+assist_support = 9     # assistência quando você joga de suporte (posição UTILITY na Riot)
+team_kill = 6          # abate do seu time numa luta em que você participou
+death = 0
+first_blood = 15
+double_kill = 25
+triple_kill = 45
+quadra_kill = 70
+penta_kill = 100
+ace = 15
+dragon = 15
+dragon_steal = 60
+elder = 30
+elder_steal = 80
+baron = 25
+baron_steal = 80
+herald = 10
+herald_steal = 40
+voidgrub = 3
+atakhan = 25
+atakhan_steal = 60
+turret = 5
+inhibitor = 10
+
+[subtitles]
+# Título do evento no topo ("PENTAKILL", "ROUBOU O BARÃO"...)
+title = true
+# Sua fala transcrita pelo Whisper, embaixo
+voice = true
+# false = não grava a legenda na imagem; fica só o .srt ao lado do vídeo, para
+# editar no CapCut ou em outro editor. O .srt é salvo nos dois casos.
+burn = true
+# tiny / base / small / medium / large-v3. GTX 1650 (4 GB): "medium".
+model = "medium"
+language = "pt"
+# auto = usa a GPU NVIDIA se existir, senão CPU. Ou force "cuda" / "cpu".
+device = "auto"
+# auto = int8_float16 na GPU, int8 na CPU.
+compute_type = "auto"
+# Faixa de áudio que tem SÓ o microfone (1 a 6). Vídeo sem essa faixa (ex.: NVIDIA App)
+# não ganha legenda de fala, senão o Whisper legendaria as falas dos campeões.
+mic_track = 2
+words_per_line = 3
+
+[estudio]
+# Preset dos trechos novos: hype, limpo, cinematico, compilado (ou um seu, pelo id).
+preset = "limpo"
+
+[efeitos]
+# Visual do comando antigo "cortar" (no Estúdio quem manda é o preset de cada trecho).
+# Legenda da fala: "blocos" (3 palavras de uma vez) ou "palavra" (cada uma entra quando é falada).
+legenda = "palavra"
+destaque = true          # pinta a palavra que está sendo falada com a cor de destaque
+fonte = "Montserrat"     # Arial Black, Montserrat, Anton, Bebas Neue ou Poppins
+cor = "#FFD700"          # cor do título e do destaque
+altura = 24              # legenda da fala: % da altura da tela, a partir de baixo
+tamanho = 1.0            # multiplicador do tamanho das letras
+zoom = true              # zoom rápido + flash no instante do lance principal
+hook = false             # primeiros segundos em preto e branco com uma frase no meio
+hook_segundos = 1.5
+
+[ia]
+# Post de cada corte (3 títulos, legenda e hashtags). Quem escreve:
+#   "auto"        = API da Anthropic se houver chave; senão o Claude Code do seu plano; senão texto pronto
+#   "api"         = só a API (chave abaixo ou ANTHROPIC_API_KEY; cobrada por uso, à parte do plano)
+#   "claude-code" = só o Claude Code (usa o plano do Claude; precisa estar logado nele)
+#   "modelo"      = texto pronto montado com os dados da partida, sem IA
+provedor = "auto"
+api_key = ""
+# Escreve o post de cada corte logo depois do comando "cortar" (no painel é por botão).
+post_automatico = false
+
+[video]
+# Faixa de áudio que vai no corte final (jogo + mic).
+audio_track = 1
+# Quadros por segundo dos vídeos verticais. 30 renderiza quase 2x mais rápido e a câmera
+# lenta aproveita os quadros extras de uma gravação em 60 fps. 60 = mais liso.
+fps_vertical = 30
+# h264_nvenc (GPU NVIDIA) ou libx264 (CPU, funciona em qualquer PC)
+encoder = "h264_nvenc"
+preset = "veryfast"   # usado só pelo libx264
+crf = 20

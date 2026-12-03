@@ -1,0 +1,16 @@
+requests>=2.31
+faster-whisper>=1.1
+numpy
+# painel web local (python -m lol_clipper painel)
+starlette>=0.40
+uvicorn>=0.30
+# post dos cortes pela API da Anthropic (opcional: só com chave em [ia] api_key)
+anthropic>=1.11
+# OCR do Windows, para ler o relógio do jogo no vídeo
+winrt-runtime
+winrt-Windows.Foundation
+winrt-Windows.Foundation.Collections
+winrt-Windows.Globalization
+winrt-Windows.Graphics.Imaging
+winrt-Windows.Media.Ocr
+winrt-Windows.Storage.Streams

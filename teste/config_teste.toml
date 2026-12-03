@@ -1,0 +1,11 @@
+# Painel de teste: usa os cortes do vídeo sintético em vez dos seus.
+#   .venv\Scripts\python -m lol_clipper --config teste\config_teste.toml painel --porta 8778
+
+[paths]
+output_dir = 'C:\lol-clipper\teste\saida'
+recordings_dir = 'C:\lol-clipper\teste'
+
+[riot]
+contas = ["Jogador Teste#BR1"]
+# API da Riot simulada pelos arquivos desta pasta (sem chave e sem internet).
+simulada = 'C:\lol-clipper\teste\riot'

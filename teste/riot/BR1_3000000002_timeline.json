@@ -1,0 +1,318 @@
+{
+ "metadata": {
+  "matchId": "BR1_3000000002"
+ },
+ "info": {
+  "frameInterval": 60000,
+  "frames": [
+   {
+    "timestamp": 0,
+    "events": []
+   },
+   {
+    "timestamp": 60000,
+    "events": []
+   },
+   {
+    "timestamp": 120000,
+    "events": []
+   },
+   {
+    "timestamp": 180000,
+    "events": [
+     {
+      "type": "CHAMPION_KILL",
+      "timestamp": 190500,
+      "killerId": 3,
+      "victimId": 7,
+      "assistingParticipantIds": []
+     },
+     {
+      "type": "CHAMPION_SPECIAL_KILL",
+      "timestamp": 190500,
+      "killerId": 3,
+      "killType": "KILL_FIRST_BLOOD"
+     }
+    ]
+   },
+   {
+    "timestamp": 240000,
+    "events": []
+   },
+   {
+    "timestamp": 300000,
+    "events": []
+   },
+   {
+    "timestamp": 360000,
+    "events": [
+     {
+      "type": "ELITE_MONSTER_KILL",
+      "timestamp": 400200,
+      "killerId": 3,
+      "killerTeamId": 100,
+      "monsterType": "HORDE",
+      "assistingParticipantIds": [
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "timestamp": 420000,
+    "events": []
+   },
+   {
+    "timestamp": 480000,
+    "events": []
+   },
+   {
+    "timestamp": 540000,
+    "events": []
+   },
+   {
+    "timestamp": 600000,
+    "events": []
+   },
+   {
+    "timestamp": 660000,
+    "events": []
+   },
+   {
+    "timestamp": 720000,
+    "events": []
+   },
+   {
+    "timestamp": 780000,
+    "events": []
+   },
+   {
+    "timestamp": 840000,
+    "events": []
+   },
+   {
+    "timestamp": 900000,
+    "events": []
+   },
+   {
+    "timestamp": 960000,
+    "events": []
+   },
+   {
+    "timestamp": 1020000,
+    "events": []
+   },
+   {
+    "timestamp": 1080000,
+    "events": []
+   },
+   {
+    "timestamp": 1140000,
+    "events": []
+   },
+   {
+    "timestamp": 1200000,
+    "events": []
+   },
+   {
+    "timestamp": 1260000,
+    "events": []
+   },
+   {
+    "timestamp": 1320000,
+    "events": []
+   },
+   {
+    "timestamp": 1380000,
+    "events": []
+   },
+   {
+    "timestamp": 1440000,
+    "events": []
+   },
+   {
+    "timestamp": 1500000,
+    "events": [
+     {
+      "type": "CHAMPION_KILL",
+      "timestamp": 1512000,
+      "killerId": 3,
+      "victimId": 8,
+      "assistingParticipantIds": [
+       2
+      ]
+     },
+     {
+      "type": "CHAMPION_KILL",
+      "timestamp": 1516000,
+      "killerId": 3,
+      "victimId": 9,
+      "assistingParticipantIds": []
+     },
+     {
+      "type": "CHAMPION_SPECIAL_KILL",
+      "timestamp": 1516000,
+      "killerId": 3,
+      "killType": "KILL_MULTI",
+      "multiKillLength": 2
+     },
+     {
+      "type": "CHAMPION_KILL",
+      "timestamp": 1530000,
+      "killerId": 8,
+      "victimId": 1,
+      "assistingParticipantIds": [
+       7
+      ]
+     },
+     {
+      "type": "CHAMPION_KILL",
+      "timestamp": 1532000,
+      "killerId": 8,
+      "victimId": 2,
+      "assistingParticipantIds": []
+     },
+     {
+      "type": "CHAMPION_SPECIAL_KILL",
+      "timestamp": 1532000,
+      "killerId": 8,
+      "killType": "KILL_MULTI",
+      "multiKillLength": 2
+     },
+     {
+      "type": "CHAMPION_KILL",
+      "timestamp": 1534000,
+      "killerId": 8,
+      "victimId": 4,
+      "assistingParticipantIds": [
+       10
+      ]
+     },
+     {
+      "type": "CHAMPION_SPECIAL_KILL",
+      "timestamp": 1534000,
+      "killerId": 8,
+      "killType": "KILL_MULTI",
+      "multiKillLength": 3
+     },
+     {
+      "type": "CHAMPION_KILL",
+      "timestamp": 1540000,
+      "killerId": 10,
+      "victimId": 3,
+      "assistingParticipantIds": []
+     },
+     {
+      "type": "ELITE_MONSTER_KILL",
+      "timestamp": 1545000,
+      "killerId": 1,
+      "killerTeamId": 100,
+      "monsterType": "DRAGON",
+      "assistingParticipantIds": [
+       3
+      ],
+      "monsterSubType": "EARTH_DRAGON"
+     }
+    ]
+   },
+   {
+    "timestamp": 1560000,
+    "events": [
+     {
+      "type": "ELITE_MONSTER_KILL",
+      "timestamp": 1578000,
+      "killerId": 3,
+      "killerTeamId": 100,
+      "monsterType": "BARON_NASHOR",
+      "assistingParticipantIds": []
+     },
+     {
+      "type": "CHAMPION_KILL",
+      "timestamp": 1580000,
+      "killerId": 3,
+      "victimId": 6,
+      "assistingParticipantIds": [
+       4
+      ]
+     },
+     {
+      "type": "ELITE_MONSTER_KILL",
+      "timestamp": 1600000,
+      "killerId": 3,
+      "killerTeamId": 100,
+      "monsterType": "DRAGON",
+      "assistingParticipantIds": [],
+      "monsterSubType": "FIRE_DRAGON"
+     },
+     {
+      "type": "BUILDING_KILL",
+      "timestamp": 1610000,
+      "killerId": 3,
+      "teamId": 200,
+      "buildingType": "TOWER_BUILDING",
+      "towerType": "OUTER_TURRET",
+      "assistingParticipantIds": []
+     },
+     {
+      "type": "CHAMPION_SPECIAL_KILL",
+      "timestamp": 1612000,
+      "killerId": 3,
+      "killType": "KILL_ACE"
+     }
+    ]
+   },
+   {
+    "timestamp": 1620000,
+    "events": [
+     {
+      "type": "GAME_END",
+      "timestamp": 1625000,
+      "winningTeam": 100
+     }
+    ]
+   }
+  ],
+  "participants": [
+   {
+    "participantId": 1,
+    "puuid": "puuid-1"
+   },
+   {
+    "participantId": 2,
+    "puuid": "puuid-2"
+   },
+   {
+    "participantId": 3,
+    "puuid": "puuid-3"
+   },
+   {
+    "participantId": 4,
+    "puuid": "puuid-4"
+   },
+   {
+    "participantId": 5,
+    "puuid": "puuid-5"
+   },
+   {
+    "participantId": 6,
+    "puuid": "puuid-6"
+   },
+   {
+    "participantId": 7,
+    "puuid": "puuid-7"
+   },
+   {
+    "participantId": 8,
+    "puuid": "puuid-8"
+   },
+   {
+    "participantId": 9,
+    "puuid": "puuid-9"
+   },
+   {
+    "participantId": 10,
+    "puuid": "puuid-10"
+   }
+  ]
+ }
+}
